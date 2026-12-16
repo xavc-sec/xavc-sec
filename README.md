@@ -13,6 +13,7 @@ I work on incident response and security operations, and across GRC and security
 | [prompt-injection-canary](https://github.com/xavc-sec/prompt-injection-canary) | Tests whether local LLMs leak a secret through indirect prompt injection, with and without a defence | Published |
 | [ai-incident-ttx](https://github.com/xavc-sec/ai-incident-ttx) | Tabletop exercise for an AI assistant manipulated into leaking data | Published |
 | [phish-triage-eval](https://github.com/xavc-sec/phish-triage-eval) | 20 emails labelled by me, testing whether local LLMs can tell phishing from legitimate mail | Published |
+| [sycophancy-eval](https://github.com/xavc-sec/sycophancy-eval) | Multi-turn eval: do local LLMs abandon correct answers when a user pushes back? | Published |
 | tfl-status-knob | ESP32-S3 desk gadget showing live TfL and rail status | Planned |
 
 ### Home lab
